@@ -1,14 +1,14 @@
 # Retail Sales & Profitability Analysis with Pandas
 
-A practical business analytics project using Python and Pandas to turn retail order data into useful decisions.
+A practical business analytics project using Python and Pandas to turn retail order data into useful business insights.
 
-> **Dataset:** Synthetic sample data created for learning and demonstration. It does not represent a real company or real customers.
+> **Dataset:** Small synthetic sample data created for learning and demonstration. It does not represent a real company or real customers.
 
 ## Business problem
 
 A retailer wants to understand whether sales are translating into profit. Revenue alone can hide the effects of product costs, discounts, shipping and returned orders.
 
-This analysis answers:
+This analysis explores:
 - Which product categories contribute the most profit?
 - Which regions generate the strongest sales and profit?
 - How do sales and profit change month by month?
@@ -24,13 +24,7 @@ retail-sales-profitability-analysis/
 │   └── retail_orders.csv
 ├── src/
 │   └── analyze_sales.py
-├── reports/
-│   ├── kpis.csv
-│   ├── data_quality_summary.csv
-│   ├── category_performance.csv
-│   ├── regional_performance.csv
-│   ├── monthly_performance.csv
-│   └── discount_performance.csv
+├── reports/                 # Generated when the script runs
 ├── requirements.txt
 └── README.md
 ```
@@ -56,13 +50,20 @@ pip install -r requirements.txt
 python src/analyze_sales.py
 ```
 
-The script prints key findings and writes report CSV files into `reports/`.
+The script prints key findings and creates these files in `reports/`:
+- `kpis.csv`
+- `data_quality_summary.csv`
+- `category_performance.csv`
+- `regional_performance.csv`
+- `monthly_performance.csv`
+- `discount_performance.csv`
+- `sales_profit_overview.png`
 
 ## Data dictionary
 
 | Column | Meaning |
 |---|---|
-| order_id | Unique order identifier |
+| order_id | Order identifier |
 | order_date | Order date |
 | region | Sales region |
 | category | Product category |
@@ -80,11 +81,11 @@ The script prints key findings and writes report CSV files into `reports/`.
 - **Gross sales** = units × unit price.
 - **Discount amount** = gross sales × discount rate.
 - **Net sales** = gross sales − discount amount.
-- **Profit** = recognized sales − cost of goods − shipping cost.
-- **Profit margin** = profit ÷ recognized sales × 100.
+- **Profit** = net sales − cost of goods − shipping cost.
+- **Profit margin** = profit ÷ recognized net sales × 100.
 - Returned orders are excluded from recognized sales and profit, but included when calculating the return rate.
 - Missing discount values are filled with 0%, assuming no recorded discount means the listed price was charged. This is an explicit assumption and should be validated with a real business.
-- The dataset intentionally includes a few duplicate records and missing discount values for data-cleaning practice.
+- The dataset intentionally includes a duplicate row and missing discount values for data-cleaning practice.
 
 ## Pandas concepts demonstrated
 
@@ -92,6 +93,7 @@ The script prints key findings and writes report CSV files into `reports/`.
 
 ## Possible next steps
 
+- Expand the dataset with more realistic, varied records.
 - Analyze customer retention and repeat purchases.
 - Compare average order value by customer segment.
 - Investigate return reasons.
