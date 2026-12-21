@@ -1,0 +1,26 @@
+order_id,order_date,region,category,product,customer_segment,units,unit_price,unit_cost,discount_pct,shipping_cost,returned
+ORD-0001,2025-01-04,West,Electronics,Wireless Mouse,Consumer,2,850,480,0.10,65,false
+ORD-0002,2025-01-07,North,Office,Notebook Pack,Consumer,5,280,110,0,45,false
+ORD-0003,2025-01-12,South,Fitness,Yoga Mat,Small Business,2,1100,560,0.05,80,false
+ORD-0004,2025-01-18,East,Home & Kitchen,Mixer,Consumer,1,3200,2150,0.15,120,false
+ORD-0005,2025-02-02,West,Office,Office Chair,Corporate,2,6200,4200,0.10,160,false
+ORD-0006,2025-02-08,North,Electronics,Headphones,Consumer,3,2200,1350,0.20,90,false
+ORD-0007,2025-02-15,South,Home & Kitchen,Water Bottle,Consumer,4,450,210,,55,false
+ORD-0008,2025-02-20,East,Fitness,Dumbbell Set,Small Business,1,2800,1800,0.05,130,true
+ORD-0009,2025-03-03,West,Electronics,Keyboard,Corporate,2,1400,820,0.10,75,false
+ORD-0010,2025-03-11,North,Home & Kitchen,Storage Set,Consumer,3,900,510,0,60,false
+ORD-0011,2025-03-19,South,Office,Desk Lamp,Consumer,2,1250,700,0.15,70,false
+ORD-0012,2025-03-25,East,Fitness,Resistance Bands,Small Business,5,650,290,0.10,85,false
+ORD-0013,2025-04-02,West,Home & Kitchen,Mixer,Corporate,1,3200,2150,0.20,110,false
+ORD-0014,2025-04-09,North,Office,Notebook Pack,Consumer,8,280,110,0.05,50,false
+ORD-0015,2025-04-16,South,Electronics,Wireless Mouse,Consumer,3,850,480,0.10,65,false
+ORD-0016,2025-04-22,East,Office,Office Chair,Corporate,1,6200,4200,0.25,150,false
+ORD-0017,2025-05-05,West,Fitness,Yoga Mat,Consumer,2,1100,560,0.10,80,false
+ORD-0018,2025-05-12,North,Electronics,Headphones,Small Business,2,2200,1350,0.15,95,false
+ORD-0019,2025-05-18,South,Home & Kitchen,Water Bottle,Consumer,6,450,210,0,55,false
+ORD-0020,2025-05-26,East,Office,Desk Lamp,Corporate,2,1250,700,0.10,70,false
+ORD-0021,2025-06-03,West,Electronics,Keyboard,Consumer,1,1400,820,,75,false
+ORD-0022,2025-06-10,North,Fitness,Dumbbell Set,Corporate,2,2800,1800,0.05,140,false
+ORD-0023,2025-06-17,South,Office,Notebook Pack,Consumer,4,280,110,0.10,45,false
+ORD-0024,2025-06-24,East,Home & Kitchen,Storage Set,Small Business,3,900,510,0.15,65,false
+ORD-0025,2025-01-04,West,Electronics,Wireless Mouse,Consumer,2,850,480,0.10,65,false
